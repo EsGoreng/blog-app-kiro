@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Tracker &amp; Blog</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <!-- Banner peringatan (ditampilkan oleh JS jika localStorage tidak tersedia) -->
+    <div id="warning-banner-area"></div>
+
+    <header class="app-header">
+      <div class="header-inner">
+        <span class="app-logo">📖 Book Tracker &amp; Blog</span>
+        <nav id="main-nav" class="main-nav" aria-label="Navigasi utama">
+          <a href="#/books" class="nav-link" data-hash="#/books">📚 Book Tracker</a>
+          <a href="#/blog" class="nav-link" data-hash="#/blog">✍️ Blog</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app-container" class="app-container">
+      <!-- Konten halaman di-render di sini oleh JavaScript -->
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
